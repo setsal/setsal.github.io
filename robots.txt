@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /files/
+
+Sitemap: https://setsal.dev/sitemap.xml
